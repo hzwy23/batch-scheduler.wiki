@@ -6,7 +6,8 @@
 
 [1. 定义参数](https://github.com/hzwy23/asofdate-etl/wiki/%E5%AE%9A%E4%B9%89%E5%8F%82%E6%95%B0)
 
-3. 定义任务组
+[2. 定义任务组](https://github.com/hzwy23/asofdate-etl/wiki/%E5%AE%9A%E4%B9%89%E4%BB%BB%E5%8A%A1%E7%BB%84)
+
 4. 定义批次
 5. 将任务添加到任务组中，并设置任务依赖关系
 6. 将任务组添加到批次中，并设置任务组依赖关系
